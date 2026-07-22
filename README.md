@@ -60,3 +60,25 @@ The main project currently in progress is Transaction Fraud Detection, which dem
 The goal of this portfolio is not only to build machine learning models, but also to connect data analysis and model outputs to business decisions.
 
 For finance, insurance, fraud, and risk analytics, model performance must be interpreted together with business trade-offs such as false positives, missed risk cases, operational review cost, and customer impact.
+# Digital Card Fraud Strategy & Decisioning
+
+A SQL and Python portfolio project focused on fraud-rule optimisation,
+risk-score threshold setting, strategy backtesting and portfolio monitoring
+for a simulated UK fintech card business.
+
+## Business Objective
+
+Reduce fraud losses while protecting legitimate customer approval rates
+and keeping manual-review volumes within operational capacity.
+
+## Target Roles
+
+- Fraud Strategy Analyst
+- Fraud Data Analyst
+- Fraud Optimisation Analyst
+- Risk Strategy Analyst
+- Decision Science Analyst
+
+## Status
+
+Planning and data design in progress.
